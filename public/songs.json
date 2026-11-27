@@ -1,107 +1,178 @@
+
 [
   {
     "id": 1,
-    "title": "Midnight Drive",
-    "artist": "Nova Lane",
-    "genre": "Synthwave",
-    "duration": 214
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 263
   },
   {
     "id": 2,
-    "title": "Paper Planes",
-    "artist": "Juno Ray",
-    "genre": "Indie",
-    "duration": 187
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 234
   },
   {
     "id": 3,
-    "title": "Golden Hour",
-    "artist": "The Hollows",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Synth-pop",
+    "duration": 200
+  },
+  {
+    "id": 4,
+    "title": "Stay",
+    "artist": "The Kid LAROI",
+    "genre": "Pop",
+    "duration": 141
+  },
+  {
+    "id": 5,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
     "genre": "Pop",
     "duration": 203
   },
   {
-    "id": 4,
-    "title": "Static Bloom",
-    "artist": "Kite & Key",
-    "genre": "Electronic",
-    "duration": 248
-  },
-  {
-    "id": 5,
-    "title": "Slow River",
-    "artist": "Marta Vega",
-    "genre": "Folk",
-    "duration": 231
-  },
-  {
     "id": 6,
-    "title": "Concrete Rain",
-    "artist": "Oddsound",
-    "genre": "Hip-Hop",
-    "duration": 196
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "duration": 204
   },
   {
     "id": 7,
-    "title": "Lantern",
-    "artist": "Elio Park",
-    "genre": "Ambient",
-    "duration": 305
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "genre": "Pop Rock",
+    "duration": 187
   },
   {
     "id": 8,
-    "title": "Back to Zero",
-    "artist": "Neon Harbor",
-    "genre": "Synthwave",
-    "duration": 178
+    "title": "Love Yourself",
+    "artist": "Justin Bieber",
+    "genre": "Pop",
+    "duration": 234
   },
   {
     "id": 9,
-    "title": "Saltwater",
-    "artist": "Juno Ray",
-    "genre": "Indie",
-    "duration": 222
+    "title": "Peaches",
+    "artist": "Justin Bieber",
+    "genre": "R&B",
+    "duration": 198
   },
   {
     "id": 10,
-    "title": "Hold the Line",
-    "artist": "Brass Theory",
-    "genre": "Rock",
-    "duration": 209
-  },
-  {
-    "id": 11,
-    "title": "Velvet Hours",
-    "artist": "Marta Vega",
-    "genre": "Jazz",
-    "duration": 264
-  },
-  {
-    "id": 12,
-    "title": "Afterglow",
-    "artist": "The Hollows",
-    "genre": "Pop",
+    "title": "Senorita",
+    "artist": "Shawn Mendes",
+    "genre": "Latin Pop",
     "duration": 191
   },
   {
+    "id": 11,
+    "title": "Havana",
+    "artist": "Camila Cabello",
+    "genre": "Latin Pop",
+    "duration": 217
+  },
+  {
+    "id": 12,
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "genre": "Electronic",
+    "duration": 212
+  },
+  {
     "id": 13,
-    "title": "Low Tide",
-    "artist": "Elio Park",
-    "genre": "Ambient",
-    "duration": 342
+    "title": "On My Way",
+    "artist": "Alan Walker",
+    "genre": "Electronic",
+    "duration": 193
   },
   {
     "id": 14,
-    "title": "Run It Back",
-    "artist": "Oddsound",
-    "genre": "Hip-Hop",
-    "duration": 183
+    "title": "Closer",
+    "artist": "The Chainsmokers",
+    "genre": "EDM",
+    "duration": 244
   },
   {
     "id": 15,
-    "title": "Wildfire",
-    "artist": "Kite & Key",
-    "genre": "Rock",
-    "duration": 227
+    "title": "Something Just Like This",
+    "artist": "The Chainsmokers",
+    "genre": "Pop",
+    "duration": 247
+  },
+  {
+    "id": 16,
+    "title": "Attention",
+    "artist": "Charlie Puth",
+    "genre": "Pop",
+    "duration": 211
+  },
+  {
+    "id": 17,
+    "title": "We Don't Talk Anymore",
+    "artist": "Charlie Puth",
+    "genre": "Pop",
+    "duration": 218
+  },
+  {
+    "id": 18,
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "genre": "Pop Rock",
+    "duration": 257
+  },
+  {
+    "id": 19,
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "genre": "Pop",
+    "duration": 189
+  },
+  {
+    "id": 20,
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "genre": "Pop",
+    "duration": 235
+  },
+  {
+    "id": 21,
+    "title": "Dance Monkey",
+    "artist": "Tones and I",
+    "genre": "Pop",
+    "duration": 210
+  },
+  {
+    "id": 22,
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "genre": "Pop",
+    "duration": 226
+  },
+  {
+    "id": 23,
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "duration": 258
+  },
+  {
+    "id": 24,
+    "title": "Dark Horse",
+    "artist": "Katy Perry",
+    "genre": "Pop",
+    "duration": 215
+  },
+  {
+    "id": 25,
+    "title": "A Thousand Years",
+    "artist": "Christina Perri",
+    "genre": "Pop",
+    "duration": 285
   }
 ]
