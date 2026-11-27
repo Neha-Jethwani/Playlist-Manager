@@ -2,9 +2,35 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light;
+  --color-ink: 25 54 37;
+  --color-ink-soft: 76 101 82;
+  --color-ink-mute: 117 139 121;
+  --color-paper: 242 248 242;
+  --color-paper-card: 255 255 255;
+  --color-paper-line: 220 234 221;
+  --color-accent: 50 125 70;
+  --color-accent-dark: 39 99 53;
+  --color-accent-tint: 225 242 226;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-ink: 234 243 235;
+  --color-ink-soft: 180 201 184;
+  --color-ink-mute: 139 164 144;
+  --color-paper: 20 31 24;
+  --color-paper-card: 30 44 34;
+  --color-paper-line: 54 73 59;
+  --color-accent: 59 132 75;
+  --color-accent-dark: 165 216 174;
+  --color-accent-tint: 43 65 49;
+}
+
 html, body, #root { min-height: 100%; }
 body { @apply bg-paper font-sans text-ink antialiased; overflow-x: hidden; }
-:focus-visible { outline: 2px solid #5b3df5; outline-offset: 2px; }
+:focus-visible { outline: 2px solid rgb(var(--color-accent) / 1); outline-offset: 2px; }
 
 @keyframes pop-in { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
 .pop-in { animation: pop-in .18s ease-out; }

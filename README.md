@@ -20,6 +20,7 @@ Deploy: import the repo in Vercel or Netlify. Build command `npm run build`, out
 - Reorder by drag and drop or the up/down buttons
 - Playlist details such as "8 songs · 32 min"
 - Now Playing bar with Play/Pause, Next, Previous and a simulated progress timer (no audio)
+- Light and dark themes with a persistent green accent palette
 - Loading, error, empty playlist and "no results" states
 - Responsive: tabs for Library/Playlists on mobile and tablet, two columns from 1024px
 

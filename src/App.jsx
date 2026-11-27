@@ -13,12 +13,13 @@ import EmptyState from './components/EmptyState.jsx'
 import PlaylistFormModal from './components/PlaylistFormModal.jsx'
 
 const Panel = ({ children, className = '' }) => (
-  <section className={`rounded-3xl bg-white p-4 shadow-sm sm:p-5 ${className}`}>{children}</section>
+  <section className={`rounded-3xl bg-paper-card p-4 shadow-sm sm:p-5 ${className}`}>{children}</section>
 )
 
 export default function App() {
   const [songs, setSongs] = useState([])
   const [status, setStatus] = useState('loading') // loading | error | ready
+  const [theme, setTheme] = useLocalStorage('theme', 'light')
   const [playlists, setPlaylists] = useLocalStorage('playlists', [])
   const [activeId, setActiveId] = useLocalStorage('activePlaylistId', null)
   const [query, setQuery] = useState('')
@@ -27,6 +28,10 @@ export default function App() {
   const [modal, setModal] = useState(null) // {type:'create'|'rename'|'delete', playlist?}
   const [dragFrom, setDragFrom] = useState(null)
   const player = usePlayer()
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+  }, [theme])
 
   const load = useCallback(() => {
     setStatus('loading')
@@ -80,17 +85,30 @@ export default function App() {
   return (
     <div className="min-h-screen pb-28">
       <header className="mx-auto flex max-w-6xl items-center gap-3 px-4 pb-3 pt-6">
-        <span className="grid h-10 w-10 place-items-center rounded-2xl bg-accent text-white">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="3" fill="#ebe7ff" /></svg>
-        </span>
-        <h1 className="text-2xl font-bold tracking-tight">Playlist Manager</h1>
+        <div className="flex min-w-0 items-center gap-3">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-accent text-white">
+            <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="3" className="fill-accent-tint" /></svg>
+          </span>
+          <h1 className="truncate text-2xl font-bold tracking-tight">Playlist Manager</h1>
+        </div>
+        <Button
+          variant="secondary"
+          size="sm"
+          icon={theme === 'light' ? 'moon' : 'sun'}
+          className="ml-auto"
+          onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}
+          aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
+          aria-pressed={theme === 'dark'}
+        >
+          {theme === 'light' ? 'Dark mode' : 'Light mode'}
+        </Button>
       </header>
 
       {/* Tabs for mobile + tablet; both panes are visible side by side from lg */}
       <nav className="mx-auto mt-2 flex max-w-6xl gap-2 px-4 lg:hidden" aria-label="Sections">
         {[['library', 'Library'], ['playlists', `Playlists (${playlists.length})`]].map(([key, label]) => (
           <button key={key} onClick={() => setTab(key)} aria-pressed={tab === key}
-            className={`h-10 flex-1 rounded-full text-sm font-medium ${tab === key ? 'bg-ink text-white' : 'bg-white text-ink-soft'}`}>
+            className={`h-10 flex-1 rounded-full text-sm font-medium ${tab === key ? 'bg-accent text-white' : 'bg-paper-card text-ink-soft'}`}>
             {label}
           </button>
         ))}
@@ -103,7 +121,7 @@ export default function App() {
           <div className="mb-3 grid gap-2 sm:grid-cols-[1fr_auto]">
             <Input aria-label="Search songs" type="search" placeholder="Search title or artist" value={query} onChange={(e) => setQuery(e.target.value)} />
             <select aria-label="Filter by genre" value={genre} onChange={(e) => setGenre(e.target.value)}
-              className="h-10 rounded-xl border border-paper-line bg-white px-3 text-sm">
+              className="h-10 rounded-xl border border-paper-line bg-paper-card px-3 text-sm">
               {genres.map((g) => <option key={g}>{g}</option>)}
             </select>
           </div>

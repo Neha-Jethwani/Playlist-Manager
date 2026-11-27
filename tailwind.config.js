@@ -4,9 +4,21 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: { DEFAULT: '#1b1740', soft: '#4a4670', mute: '#7d7a9c' },
-        paper: { DEFAULT: '#f3f2f9', card: '#ffffff', line: '#e0def0' },
-        accent: { DEFAULT: '#5b3df5', dark: '#4529d6', tint: '#ebe7ff' },
+        ink: {
+          DEFAULT: 'rgb(var(--color-ink) / <alpha-value>)',
+          soft: 'rgb(var(--color-ink-soft) / <alpha-value>)',
+          mute: 'rgb(var(--color-ink-mute) / <alpha-value>)',
+        },
+        paper: {
+          DEFAULT: 'rgb(var(--color-paper) / <alpha-value>)',
+          card: 'rgb(var(--color-paper-card) / <alpha-value>)',
+          line: 'rgb(var(--color-paper-line) / <alpha-value>)',
+        },
+        accent: {
+          DEFAULT: 'rgb(var(--color-accent) / <alpha-value>)',
+          dark: 'rgb(var(--color-accent-dark) / <alpha-value>)',
+          tint: 'rgb(var(--color-accent-tint) / <alpha-value>)',
+        },
         coral: '#ff5a5f',
       },
       fontFamily: {

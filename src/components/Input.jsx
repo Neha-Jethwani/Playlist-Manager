@@ -10,7 +10,7 @@ const Input = forwardRef(function Input({ label, error, className = '', ...rest 
         ref={ref}
         aria-invalid={!!error}
         aria-describedby={error ? `${id}-err` : undefined}
-        className={`h-10 w-full rounded-xl border bg-white px-3 text-sm placeholder:text-ink-mute ${error ? 'border-coral' : 'border-paper-line'}`}
+        className={`h-10 w-full rounded-xl border bg-paper-card px-3 text-sm placeholder:text-ink-mute ${error ? 'border-coral' : 'border-paper-line'}`}
         {...rest}
       />
       {error && <p id={`${id}-err`} className="mt-1 text-sm text-coral">{error}</p>}
