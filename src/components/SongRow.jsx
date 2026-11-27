@@ -1,4 +1,3 @@
-import Button from './Button.jsx'
 import Icon from './Icon.jsx'
 import { formatDuration } from '../utils/format.js'
 
@@ -28,4 +27,3 @@ export default function SongRow({ song, isCurrent, isPlaying, onPlay, draggable,
     </li>
   )
 }
-export { Button }
