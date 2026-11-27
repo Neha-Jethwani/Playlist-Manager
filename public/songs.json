@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Midnight Drive",
+    "artist": "Nova Lane",
+    "genre": "Synthwave",
+    "duration": 214
+  },
+  {
+    "id": 2,
+    "title": "Paper Planes",
+    "artist": "Juno Ray",
+    "genre": "Indie",
+    "duration": 187
+  },
+  {
+    "id": 3,
+    "title": "Golden Hour",
+    "artist": "The Hollows",
+    "genre": "Pop",
+    "duration": 203
+  },
+  {
+    "id": 4,
+    "title": "Static Bloom",
+    "artist": "Kite & Key",
+    "genre": "Electronic",
+    "duration": 248
+  },
+  {
+    "id": 5,
+    "title": "Slow River",
+    "artist": "Marta Vega",
+    "genre": "Folk",
+    "duration": 231
+  },
+  {
+    "id": 6,
+    "title": "Concrete Rain",
+    "artist": "Oddsound",
+    "genre": "Hip-Hop",
+    "duration": 196
+  },
+  {
+    "id": 7,
+    "title": "Lantern",
+    "artist": "Elio Park",
+    "genre": "Ambient",
+    "duration": 305
+  },
+  {
+    "id": 8,
+    "title": "Back to Zero",
+    "artist": "Neon Harbor",
+    "genre": "Synthwave",
+    "duration": 178
+  },
+  {
+    "id": 9,
+    "title": "Saltwater",
+    "artist": "Juno Ray",
+    "genre": "Indie",
+    "duration": 222
+  },
+  {
+    "id": 10,
+    "title": "Hold the Line",
+    "artist": "Brass Theory",
+    "genre": "Rock",
+    "duration": 209
+  },
+  {
+    "id": 11,
+    "title": "Velvet Hours",
+    "artist": "Marta Vega",
+    "genre": "Jazz",
+    "duration": 264
+  },
+  {
+    "id": 12,
+    "title": "Afterglow",
+    "artist": "The Hollows",
+    "genre": "Pop",
+    "duration": 191
+  },
+  {
+    "id": 13,
+    "title": "Low Tide",
+    "artist": "Elio Park",
+    "genre": "Ambient",
+    "duration": 342
+  },
+  {
+    "id": 14,
+    "title": "Run It Back",
+    "artist": "Oddsound",
+    "genre": "Hip-Hop",
+    "duration": 183
+  },
+  {
+    "id": 15,
+    "title": "Wildfire",
+    "artist": "Kite & Key",
+    "genre": "Rock",
+    "duration": 227
+  }
+]
